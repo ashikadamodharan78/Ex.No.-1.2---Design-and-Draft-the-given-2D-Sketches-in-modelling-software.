@@ -12,7 +12,8 @@
  ## PROCEDURE
 <img width="1063" height="760" alt="Screenshot 2026-11-30 153905" src="https://github.com/user-attachments/assets/a859430a-75ab-41e7-8402-294221a4bef8" />
 
-1.Open new file and then select sketch icon.
+
+1.Open new file and then select sketch icon.                                                                                                       
 2.Select the xy plane for sketching
 3.Draw center line both horizontally and vertically
 4.Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
