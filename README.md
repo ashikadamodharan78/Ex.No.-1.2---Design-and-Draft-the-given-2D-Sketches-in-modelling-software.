@@ -14,11 +14,11 @@
 
 
 1.Open new file and then select sketch icon.                                                                                                       
-2.Select the xy plane for sketching
-3.Draw center line both horizontally and vertically
-4.Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
-5.Draw line and make it tangent to the circles
-6.Mirror the sketch
+2.Select the xy plane for sketching                                                                                                                                    
+3.Draw center line both horizontally and vertically                                                                                                                    
+4.Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.                                                                      
+5.Draw line and make it tangent to the circles                                                                                                                         
+6.Mirror the sketch                                                                         
 
  ## SKETCH
 <img width="1233" height="663" alt="Screenshot 2026-11-30 153834" src="https://github.com/user-attachments/assets/5341f03b-4260-404f-89c3-8ccabb2f2094" />
